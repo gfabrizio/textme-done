@@ -1,0 +1,6 @@
+{
+  "name": "textme-done",
+  "version": "0.2.0",
+  "description": "Telegram notifications, approvals and replies for local Claude Code sessions.",
+  "author": {"name": "Guilherme Fabrizio"}
+}
